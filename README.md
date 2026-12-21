@@ -1,4 +1,4 @@
-# Hi, I'm Prasanth 👋
+# Hi, I'm Prasanth 
 
 ### Electronics & Communication Engineering Student | Software Developer
 
@@ -6,7 +6,7 @@ I'm a B.Tech ECE student at Newtons Engineering College, graduating in 2027, wit
 
 I enjoy working across frontend, backend, mobile development, and exploring AI/ML technologies.
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 - **Languages:** JavaScript, Python, HTML, CSS
 - **Frontend:** React.js, Tailwind CSS
@@ -17,7 +17,7 @@ I enjoy working across frontend, backend, mobile development, and exploring AI/M
 - **AI/ML:** NumPy, Pandas, Matplotlib, Scikit-learn
 - **Deployment:** Vercel, Railway
 
-## 🚀 Featured Project
+##  Featured Project
 
 ### College Management System
 
@@ -38,19 +38,19 @@ A multi-component college management application built around a shared backend.
 
 **Live Admin Dashboard:** https://college-admin-ivory.vercel.app
 
-## 📚 Currently Learning
+##  Currently Learning
 
 - Machine Learning
 - Applied AI
 - Building practical software applications
 
-## 🌐 Connect With Me
+##  Connect With Me
 
 - **GitHub:** https://github.com/bunny-0412
 - **LinkedIn:** https://www.linkedin.com/in/prashanth-prashanth-b51587340
 - **Email:** prashanth73004@gmail.com
 
-## 🗣️ Languages
+##  Languages
 
 English | Telugu | Tamil | Hindi
 
